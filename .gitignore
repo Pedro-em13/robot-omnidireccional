@@ -1,0 +1,12 @@
+# Credenciales (nunca subir)
+config.py
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Sistema
+.DS_Store
+Thumbs.db
+.vscode/
